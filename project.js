@@ -48,7 +48,7 @@ const projects = {
 const id = new URLSearchParams(window.location.search).get("id");
 const project = projects[id] || projects["application-gestion"];
 
-document.title = `${project.title} | KK Prod`;
+document.title = `${project.title} | KK PROD`;
 document.getElementById("project-category").textContent = project.category;
 document.getElementById("project-title").textContent = project.title;
 document.getElementById("project-summary").textContent = project.summary;
@@ -78,6 +78,11 @@ document.getElementById("project-year").textContent = new Date().getFullYear();
 
 const videoGrid = document.getElementById("project-video-grid");
 if (project.videos && project.videos.length > 0) {
+  const videoTitle = document.getElementById("project-videos-title");
+  const count = project.videos.length;
+  if (videoTitle) {
+    videoTitle.innerHTML = `${count} vidéo${count > 1 ? "s" : ""} du <em>projet.</em>`;
+  }
   project.videos.forEach((item) => {
     const card = document.createElement("article");
     card.innerHTML = `
