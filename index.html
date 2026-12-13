@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Développeur web d'application, maintenancier informatique et formateur à Ouagadougou, Burkina Faso.">
+  <title>KK Prod - Développement web & Maintenance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="accueil">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+        <svg class="brand-logo" viewBox="0 0 120 120" role="img" aria-label="Logo KK Prod">
+          <circle cx="60" cy="60" r="58" fill="#2f64d8"/>
+          <circle cx="60" cy="60" r="47" fill="none" stroke="#fff" stroke-width="3" opacity=".95"/>
+          <path d="M31 35h12v22l18-22h16L57 59l22 27H62L43 66v20H31V35z" fill="#fff"/>
+          <path d="M69 35h12v22l18-22v51H87V65L76 78l-7 8V35z" fill="#e7ad43"/>
+        </svg>
+        <span>KK PROD</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#formation">Formation</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#apropos">À propos</a>
+        <a class="nav-cta" href="#contact">Me contacter</a>
+      </div>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Disponible pour vos projets</p>
+        <h1>Je transforme vos idées en <em>solutions digitales.</em></h1>
+        <p class="hero-text">Développement d'applications web, maintenance informatique et formations pratiques à Ouagadougou.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Démarrer un projet <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#realisations">Voir mes réalisations</a>
+        </div>
+        <div class="hero-stats" aria-label="Domaines d'expertise">
+          <div><strong>Web</strong><span>Applications modernes</span></div>
+          <div><strong>IT</strong><span>Maintenance fiable</span></div>
+          <div><strong>Acad.</strong><span>Formation pratique</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-card-top">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span>portfolio.dev</span>
+          </div>
+          <div class="code-lines" aria-label="Illustration de code">
+            <div><b>01</b><span class="purple">const</span> <span class="blue">solution</span> = {</div>
+            <div><b>02</b>&nbsp;&nbsp;design: <span class="green">"sur mesure"</span>,</div>
+            <div><b>03</b>&nbsp;&nbsp;performance: <span class="orange">true</span>,</div>
+            <div><b>04</b>&nbsp;&nbsp;formation: <span class="green">"incluse"</span></div>
+            <div><b>05</b>};</div>
+          </div>
+        </div>
+        <div class="floating-card floating-card-top">
+          <span class="status-icon">✓</span>
+          <div><strong>Projet livré</strong><small>Dans les délais</small></div>
+        </div>
+        <div class="floating-card floating-card-bottom">
+          <div class="mini-chart"><i></i><i></i><i></i><i></i><i></i></div>
+          <div><strong>Qualité</strong><small>Tests & suivi</small></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="tech-ticker" aria-label="Technologies utilisées">
+      <div class="tech-track">
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5"><span>HTML</span></div>
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS3"><span>CSS</span></div>
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript"><span>JavaScript</span></div>
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5"><span>HTML</span></div>
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS3"><span>CSS</span></div>
+        <div class="tech-item"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript"><span>JavaScript</span></div>
+      </div>
+    </div>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Mes expertises</p>
+            <h2>Des solutions pensées pour <em>vos besoins.</em></h2>
+          </div>
+          <p>Du besoin initial à la maintenance, j'accompagne particuliers, entreprises et apprenants avec des solutions simples et efficaces.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Développement web</h3>
+            <p>Sites vitrines, applications web, tableaux de bord et interfaces adaptées à vos objectifs.</p>
+            <a href="#contact">En savoir plus <span>→</span></a>
+          </article>
+          <article class="service-card featured">
+            <div class="service-number">02</div>
+            <div class="service-icon" aria-hidden="true">⚙</div>
+            <h3>Maintenance informatique</h3>
+            <p>Diagnostic, réparation, optimisation, sécurisation et maintenance de vos équipements.</p>
+            <a href="#contact">En savoir plus <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <div class="service-icon" aria-hidden="true">▸</div>
+            <h3>Formation & suivi</h3>
+            <p>Apprentissage pratique du développement web, accompagné pas à pas jusqu'à l'autonomie.</p>
+            <a href="#formation">En savoir plus <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="realisations">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Portfolio</p>
+            <h2>Quelques projets <em>réalisés.</em></h2>
+          </div>
+          <div class="project-filters" aria-label="Filtrer les projets">
+            <button class="active" type="button" data-filter="all">Tous</button>
+            <button type="button" data-filter="web">Web</button>
+            <button type="button" data-filter="formation">Formation</button>
+            <button type="button" data-filter="cyber">Cybersécurité</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web" data-project="application-gestion">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85" alt="Application de gestion affichée sur ordinateur">
+              <span class="project-tag">Application web</span>
+            </div>
+            <div class="project-body">
+              <h3>Application de gestion</h3>
+              <p>Tableau de bord, suivi des données et interface d'administration sur mesure.</p>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="web" data-project="solutions-entreprise">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85" alt="Interface de commerce numérique">
+              <span class="project-tag">Site vitrine</span>
+            </div>
+            <div class="project-body">
+              <h3>Solutions pour entreprise</h3>
+              <p>Présentation professionnelle, acquisition de clients et présence en ligne fiable.</p>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="formation" data-project="atelier-web">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85" alt="Apprenants suivant une formation">
+              <span class="project-tag">Formation</span>
+              <button class="video-play" type="button" aria-label="Lire la vidéo de formation" data-video="https://www.youtube.com/embed/nu_pCVPKzTk">▶</button>
+            </div>
+            <div class="project-body">
+              <h3>Atelier développement web</h3>
+              <p>Formation pratique avec projets réels, suivi personnalisé et mise en autonomie.</p>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="cyber" data-project="initiation-cybersecurite">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1000&q=85" alt="Sécurité informatique et cybersécurité">
+              <span class="project-tag">Cybersécurité</span>
+            </div>
+            <div class="project-body">
+              <h3>Initiation à la cybersécurité</h3>
+              <p>Notions essentielles de sécurité informatique, bonnes pratiques et sensibilisation aux risques numériques.</p>
+              <a class="project-download" href="Initiation SI 2025.pdf" download="Initiation SI 2025.pdf" aria-label="Télécharger Initiation SI 2025">
+                Télécharger le fichier <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="training section" id="formation">
+      <div class="container training-layout">
+        <div class="training-media">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=85" alt="Séance de formation informatique">
+          <div class="training-badge"><strong>100%</strong><span>Pratique</span></div>
+        </div>
+        <div class="training-copy">
+          <p class="section-label">Apprendre autrement</p>
+          <h2>Une formation conçue pour <em>la réussite.</em></h2>
+          <p>Acquérez les compétences nécessaires pour concevoir des sites modernes, comprendre les technologies du web et gérer vos projets avec confiance.</p>
+          <ul class="training-list">
+            <li><span>✓</span><div><strong>Modules pratiques</strong><small>Travail sur des projets concrets</small></div></li>
+            <li><span>✓</span><div><strong>Suivi personnalisé</strong><small>Accompagnement adapté à votre niveau</small></div></li>
+            <li><span>✓</span><div><strong>Compétences professionnelles</strong><small>Des bases solides pour progresser</small></div></li>
+          </ul>
+          <div class="training-actions">
+            <a class="button button-primary" href="#contact">Demander une formation <span>↗</span></a>
+            <a class="download-button" href="formation.pdf" download="Programme-de-formation-KK-Prod.pdf">
+              <span class="download-icon" aria-hidden="true">↓</span>
+              <span><strong>Télécharger le programme</strong><small>Fichier PDF</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Formations validées</p>
+            <h2>Mes <em>certifications.</em></h2>
+          </div>
+          <p>Attestations obtenues au cours de mes formations en informatique, développement web et cybersécurité.</p>
+        </div>
+
+        <div class="certification-grid">
+          <article class="certification-card">
+            <button class="certification-image" type="button" data-certification="certifications/certification-1.jpg" aria-label="Voir l'attestation 1">
+              <img src="certifications/certification-1.jpg" alt="Attestation de formation 1">
+              <span>Attestation 1</span>
+            </button>
+          </article>
+          <article class="certification-card">
+            <button class="certification-image" type="button" data-certification="certifications/certification-2.jpg" aria-label="Voir l'attestation 2">
+              <img src="certifications/certification-2.jpg" alt="Attestation de formation 2">
+              <span>Attestation 2</span>
+            </button>
+          </article>
+          <article class="certification-card">
+            <button class="certification-image" type="button" data-certification="certifications/certification-3.jpg" aria-label="Voir l'attestation 3">
+              <img src="certifications/certification-3.jpg" alt="Attestation de formation 3">
+              <span>Attestation 3</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="apropos">
+      <div class="container about-layout">
+        <div>
+          <p class="section-label">À propos</p>
+          <h2>La technologie au service de <em>vos ambitions.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>Basé à Dassasgho, dans le secteur de Ouagadougou, j'accompagne mes clients dans la création de leurs outils numériques et dans la résolution de leurs besoins informatiques.</p>
+          <p>Mon approche repose sur l'écoute, la pédagogie et la qualité. Chaque projet est traité avec sérieux, transparence et souci du résultat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-card">
+        <div class="contact-intro">
+          <p class="section-label">Parlons de votre projet</p>
+          <h2>Une idée ?<br><em>Transformons-la en réalité.</em></h2>
+          <p class="contact-location">Dassasgho, Ouagadougou - Burkina Faso</p>
+          <div class="direct-contact">
+            <a href="https://wa.me/22604968824" target="_blank" rel="noopener">
+              <span class="contact-method whatsapp">WA</span>
+              <span><small>WhatsApp</small><strong>+226 04 96 88 24</strong></span>
+            </a>
+            <a href="tel:+22604968824">
+              <span class="contact-method phone">TEL</span>
+              <span><small>Appel direct</small><strong>+226 04 96 88 24</strong></span>
+            </a>
+          </div>
+          <div class="qr-block">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;data=tel%3A%2B22604968824" alt="QR code pour appeler le +226 04 96 88 24">
+            <div><strong>Scanner pour appeler</strong><small>Ouvrez l'appareil photo</small></div>
+          </div>
+        </div>
+        <form class="contact-form" id="whatsapp-form">
+          <label>Votre nom
+            <input type="text" name="name" placeholder="Entrez votre nom" required>
+          </label>
+          <label>Votre téléphone
+            <input type="tel" name="phone" placeholder="+226 ...">
+          </label>
+          <label>Objet de votre message
+            <select name="subject" required>
+              <option value="Développement web">Développement web</option>
+              <option value="Maintenance informatique">Maintenance informatique</option>
+              <option value="Formation">Formation</option>
+              <option value="Cybersécurité">Cybersécurité</option>
+              <option value="Autre demande">Autre demande</option>
+            </select>
+          </label>
+          <label>Votre message
+            <textarea name="message" rows="5" placeholder="Décrivez votre besoin..." required></textarea>
+          </label>
+          <button class="button whatsapp-submit" type="submit">Envoyer sur WhatsApp <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-logo" viewBox="0 0 120 120" role="img" aria-label="Logo KK Prod">
+          <circle cx="60" cy="60" r="58" fill="#2f64d8"/>
+          <circle cx="60" cy="60" r="47" fill="none" stroke="#fff" stroke-width="3" opacity=".95"/>
+          <path d="M31 35h12v22l18-22h16L57 59l22 27H62L43 66v20H31V35z" fill="#fff"/>
+          <path d="M69 35h12v22l18-22v51H87V65L76 78l-7 8V35z" fill="#e7ad43"/>
+        </svg>
+        <span>KK PROD</span>
+      </a>
+      <p>© <span id="year"></span> KK Prod. Tous droits réservés.</p>
+      <a href="#accueil" class="back-top" aria-label="Retour en haut">↑</a>
+    </div>
+  </footer>
+
+  <div class="video-modal" role="dialog" aria-modal="true" aria-label="Vidéo de formation" hidden>
+    <button class="video-close" type="button" aria-label="Fermer la vidéo">×</button>
+    <div class="video-frame"><iframe title="Vidéo de formation" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  </div>
+
+  <div class="certification-modal" role="dialog" aria-modal="true" aria-label="Attestation agrandie" hidden>
+    <button class="certification-close" type="button" aria-label="Fermer l'attestation">×</button>
+    <img src="" alt="Attestation agrandie">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

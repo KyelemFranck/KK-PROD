@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détail du projet | KK Prod</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body class="project-page">
+  <nav class="project-nav">
+    <div class="container project-nav-inner">
+      <a class="brand" href="index.html#accueil" aria-label="Retour à l'accueil">
+        <svg class="brand-logo" viewBox="0 0 120 120" role="img" aria-label="Logo KK Prod">
+          <circle cx="60" cy="60" r="58" fill="#2f64d8"/>
+          <circle cx="60" cy="60" r="47" fill="none" stroke="#fff" stroke-width="3" opacity=".95"/>
+          <path d="M31 35h12v22l18-22h16L57 59l22 27H62L43 66v20H31V35z" fill="#fff"/>
+          <path d="M69 35h12v22l18-22v51H87V65L76 78l-7 8V35z" fill="#e7ad43"/>
+        </svg>
+        <span>KK PROD</span>
+      </a>
+      <a class="back-link" href="index.html#realisations">← Tous les projets</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="project-hero">
+      <div class="container project-hero-grid">
+        <div>
+          <p class="section-label" id="project-category">Projet</p>
+          <h1 id="project-title">Projet sélectionné</h1>
+          <p class="project-summary" id="project-summary"></p>
+          <div class="project-meta" id="project-meta"></div>
+        </div>
+        <img id="project-cover" src="" alt="">
+      </div>
+    </header>
+
+    <section class="project-details section">
+      <div class="container">
+        <div class="project-description">
+          <div>
+            <p class="section-label">Présentation</p>
+            <h2>Le projet en <em>détails.</em></h2>
+          </div>
+          <p id="project-description"></p>
+        </div>
+
+        <div class="project-videos-heading">
+          <div>
+            <p class="section-label">Démonstration</p>
+            <h2>3 vidéos du <em>projet.</em></h2>
+          </div>
+        </div>
+        <div class="project-video-grid" id="project-video-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html#accueil">
+        <svg class="brand-logo" viewBox="0 0 120 120" role="img" aria-label="Logo KK Prod">
+          <circle cx="60" cy="60" r="58" fill="#2f64d8"/>
+          <circle cx="60" cy="60" r="47" fill="none" stroke="#fff" stroke-width="3" opacity=".95"/>
+          <path d="M31 35h12v22l18-22h16L57 59l22 27H62L43 66v20H31V35z" fill="#fff"/>
+          <path d="M69 35h12v22l18-22v51H87V65L76 78l-7 8V35z" fill="#e7ad43"/>
+        </svg>
+        <span>KK PROD</span>
+      </a>
+      <p>© <span id="project-year"></span> KK Prod.</p>
+    </div>
+  </footer>
+
+  <script src="project.js"></script>
+</body>
+</html>

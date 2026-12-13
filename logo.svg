@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Logo KK Prod</title>
+  <rect width="120" height="120" rx="60" fill="#2f64d8"/>
+  <circle cx="60" cy="60" r="47" fill="none" stroke="#ffffff" stroke-width="3" opacity=".95"/>
+  <path d="M31 35h12v22l18-22h16L57 59l22 27H62L43 66v20H31V35z" fill="#ffffff"/>
+  <path d="M69 35h12v22l18-22v51H87V65L76 78l-7 8V35z" fill="#e7ad43"/>
+</svg>
