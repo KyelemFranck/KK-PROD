@@ -33,12 +33,14 @@ const iframe = modal.querySelector("iframe");
 const videoPlay = document.querySelector(".video-play");
 const videoClose = document.querySelector(".video-close");
 
-videoPlay.addEventListener("click", () => {
-  iframe.src = videoPlay.dataset.video + "?autoplay=1";
-  modal.hidden = false;
-  document.body.style.overflow = "hidden";
-  videoClose.focus();
-});
+if (videoPlay) {
+  videoPlay.addEventListener("click", () => {
+    iframe.src = videoPlay.dataset.video + "?autoplay=1";
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    videoClose.focus();
+  });
+}
 
 function closeVideo() {
   modal.hidden = true;

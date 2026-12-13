@@ -7,9 +7,7 @@ const projects = {
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
     tags: ["Application web", "Tableau de bord", "Administration"],
     videos: [
-      { file: "application-gestion/1.mp4", title: "Présentation générale" },
-      { file: "application-gestion/2.mp4", title: "Fonctionnalités principales" },
-      { file: "application-gestion/3.mp4", title: "Résultat final" }
+      { file: "application-gestion/43410.mp4", title: "Démonstration de l'application" }
     ]
   },
   "solutions-entreprise": {
@@ -20,9 +18,8 @@ const projects = {
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85",
     tags: ["Site responsive", "Présentation", "Contact"],
     videos: [
-      { file: "solutions-entreprise/1.mp4", title: "Présentation générale" },
-      { file: "solutions-entreprise/2.mp4", title: "Navigation du site" },
-      { file: "solutions-entreprise/3.mp4", title: "Version responsive" }
+      { file: "solutions-entreprise/43373.mp4", title: "Présentation du site" },
+      { file: "solutions-entreprise/43380.mp4", title: "Démonstration du projet" }
     ]
   },
   "atelier-web": {
@@ -32,11 +29,7 @@ const projects = {
     description: "Les apprenants réalisent des exercices concrets et construisent progressivement des interfaces web. Chaque module combine explication, pratique, correction et suivi personnalisé.",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85",
     tags: ["HTML", "CSS", "JavaScript", "Suivi"],
-    videos: [
-      { file: "atelier-web/1.mp4", title: "Cours pratique" },
-      { file: "atelier-web/2.mp4", title: "Exercice avec les apprenants" },
-      { file: "atelier-web/3.mp4", title: "Projet réalisé" }
-    ]
+    videos: []
   },
   "initiation-cybersecurite": {
     category: "Cybersécurité",
@@ -47,9 +40,7 @@ const projects = {
     tags: ["Sécurité", "Sensibilisation", "Bonnes pratiques"],
     download: "Initiation SI 2025.pdf",
     videos: [
-      { file: "initiation-cybersecurite/1.mp4", title: "Introduction à la cybersécurité" },
-      { file: "initiation-cybersecurite/2.mp4", title: "Risques et bonnes pratiques" },
-      { file: "initiation-cybersecurite/3.mp4", title: "Démonstration pratique" }
+      { file: "initiation-cybersecurite/43389.mp4", title: "Démonstration cybersécurité" }
     ]
   }
 };
@@ -86,16 +77,22 @@ if (project.download) {
 document.getElementById("project-year").textContent = new Date().getFullYear();
 
 const videoGrid = document.getElementById("project-video-grid");
-project.videos.forEach((item) => {
-  const card = document.createElement("article");
-  card.innerHTML = `
-    <video controls preload="metadata">
-      <source src="videos/${item.file}" type="video/mp4">
-    </video>
-    <h3>${item.title}</h3>
-  `;
-  card.querySelector("video").addEventListener("error", () => {
-    card.classList.add("video-missing");
+if (project.videos && project.videos.length > 0) {
+  project.videos.forEach((item) => {
+    const card = document.createElement("article");
+    card.innerHTML = `
+      <video controls preload="metadata">
+        <source src="videos/${item.file}" type="video/mp4">
+      </video>
+      <h3>${item.title}</h3>
+    `;
+    card.querySelector("video").addEventListener("error", () => {
+      card.classList.add("video-missing");
+    });
+    videoGrid.appendChild(card);
   });
-  videoGrid.appendChild(card);
-});
+} else {
+  const heading = document.querySelector(".project-videos-heading");
+  if (heading) heading.remove();
+  videoGrid.remove();
+}
