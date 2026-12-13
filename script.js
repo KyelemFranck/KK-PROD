@@ -1,17 +1,19 @@
 const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 
-menuButton.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-});
-
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
+if (menuButton && navLinks) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
   });
-});
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    });
+  });
+}
 
 const filterButtons = document.querySelectorAll(".project-filters button");
 const projectCards = document.querySelectorAll(".project-card");
@@ -29,9 +31,9 @@ filterButtons.forEach((button) => {
 });
 
 const modal = document.querySelector(".video-modal");
-const iframe = modal.querySelector("iframe");
+const iframe = modal ? modal.querySelector("iframe") : null;
 const videoPlay = document.querySelector(".video-play");
-const videoClose = document.querySelector(".video-close");
+const videoClose = modal ? modal.querySelector(".video-close") : null;
 
 if (videoPlay) {
   videoPlay.addEventListener("click", () => {
@@ -43,25 +45,27 @@ if (videoPlay) {
 }
 
 function closeVideo() {
-  modal.hidden = true;
-  iframe.src = "";
+  if (modal) modal.hidden = true;
+  if (iframe) iframe.src = "";
   document.body.style.overflow = "";
-  videoPlay.focus();
+  if (videoPlay) videoPlay.focus();
 }
 
-videoClose.addEventListener("click", closeVideo);
-modal.addEventListener("click", (event) => {
-  if (event.target === modal) closeVideo();
-});
+if (videoClose) videoClose.addEventListener("click", closeVideo);
+if (modal) {
+  modal.addEventListener("click", (event) => {
+    if (event.target === modal) closeVideo();
+  });
+}
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && !modal.hidden) closeVideo();
-  if (event.key === "Escape" && !certificationModal.hidden) closeCertificationModal();
+  if (event.key === "Escape" && modal && !modal.hidden) closeVideo();
+  if (event.key === "Escape" && certificationModal && !certificationModal.hidden) closeCertificationModal();
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const whatsappForm = document.getElementById("whatsapp-form");
-whatsappForm.addEventListener("submit", (event) => {
+whatsappForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(whatsappForm);
   const message = [
@@ -77,29 +81,31 @@ whatsappForm.addEventListener("submit", (event) => {
 });
 
 const certificationModal = document.querySelector(".certification-modal");
-const certificationModalImage = certificationModal.querySelector("img");
-const certificationClose = certificationModal.querySelector(".certification-close");
+const certificationModalImage = certificationModal?.querySelector("img");
+const certificationClose = certificationModal?.querySelector(".certification-close");
 
 document.querySelectorAll(".certification-image").forEach((button) => {
   button.addEventListener("click", () => {
     certificationModalImage.src = button.dataset.certification;
     certificationModalImage.alt = button.querySelector("img").alt;
-    certificationModal.hidden = false;
+    if (certificationModal) certificationModal.hidden = false;
     document.body.style.overflow = "hidden";
     certificationClose.focus();
   });
 });
 
 function closeCertificationModal() {
-  certificationModal.hidden = true;
-  certificationModalImage.src = "";
+  if (certificationModal) certificationModal.hidden = true;
+  if (certificationModalImage) certificationModalImage.src = "";
   document.body.style.overflow = "";
 }
 
-certificationClose.addEventListener("click", closeCertificationModal);
-certificationModal.addEventListener("click", (event) => {
-  if (event.target === certificationModal) closeCertificationModal();
-});
+if (certificationClose) certificationClose.addEventListener("click", closeCertificationModal);
+if (certificationModal) {
+  certificationModal.addEventListener("click", (event) => {
+    if (event.target === certificationModal) closeCertificationModal();
+  });
+}
 
 document.querySelectorAll(".project-card[data-project]").forEach((card) => {
   card.addEventListener("click", (event) => {

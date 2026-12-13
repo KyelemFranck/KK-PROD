@@ -1,13 +1,13 @@
 const projects = {
   "application-gestion": {
     category: "Application web",
-    title: "Application de gestion",
-    summary: "Une solution complète pour centraliser les données, suivre les activités et simplifier l'administration.",
-    description: "Cette application a été conçue pour offrir une interface claire, des tableaux de bord utiles et une gestion efficace des informations. Elle améliore le suivi des opérations tout en restant accessible aux utilisateurs.",
+    title: "Application de mobile et de gestion",
+    summary: "Une solution complète pour centraliser les données ,suivre les activités et simplifier l'administration. Elle offre une interface intuitive et des fonctionnalités avancées pour améliorer l'efficacité opérationnelle.",
+    description: "Nous concevons des applications mobiles et web pour répondre aux besoins spécifiques de nos clients. Notre approche combine design intuitif et fonctionnalités puissantes pour offrir une expérience utilisateur optimale.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
-    tags: ["Application web", "Tableau de bord", "Administration"],
+    tags: ["Application web", "Tableau de bord", "Administration", "E-Commerce"],
     videos: [
-      { file: "application-gestion/43410.mp4", title: "Démonstration de l'application" }
+      { file: "application-gestion/43410.mp4", title: "9 étapes pour créer une application" }
     ]
   },
   "solutions-entreprise": {

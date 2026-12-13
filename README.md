@@ -24,7 +24,7 @@ Le site est conçu en HTML, CSS et JavaScript, sans framework ni base de donnée
 - Page de détails séparée pour chaque projet.
 - Trois emplacements vidéo pour chaque projet.
 - Section cybersécurité avec le fichier `Initiation SI 2025.pdf`.
-- Section formations avec le fichier téléchargeable `formation.pdf`.
+- Section formations avec le fichier téléchargeable `Initiation SI 2025.pdf`.
 - Galerie de trois certifications avec aperçu agrandi.
 - Bouton WhatsApp avec génération automatique du message depuis le formulaire.
 - Bouton d'appel direct.
@@ -49,9 +49,9 @@ Le logo est intégré directement dans les fichiers HTML sous forme SVG. Il peut
 
 Placez les trois images dans le dossier `certifications/` :
 
-- `certification-1.jpg`
-- `certification-2.jpg`
-- `certification-3.jpg`
+- `Attestation eagle vision.jpg`
+- `Certificat cybert securite.jpg`
+- `Certificat developpement web.jpg`
 
 Les fichiers peuvent également être au format PNG ou WebP si les chemins correspondants sont modifiés dans `index.html`.
 
@@ -59,10 +59,10 @@ Les fichiers peuvent également être au format PNG ou WebP si les chemins corre
 
 Placez les vidéos MP4 dans les dossiers suivants :
 
-- `videos/application-gestion/1.mp4`, `2.mp4`, `3.mp4`
-- `videos/solutions-entreprise/1.mp4`, `2.mp4`, `3.mp4`
-- `videos/atelier-web/1.mp4`, `2.mp4`, `3.mp4`
-- `videos/initiation-cybersecurite/1.mp4`, `2.mp4`, `3.mp4`
+- `videos/application-gestion/43410.mp4`
+- `videos/solutions-entreprise/43373.mp4`
+- `videos/solutions-entreprise/43380.mp4`
+- `videos/initiation-cybersecurite/43389.mp4`
 
 ## Ouvrir le site
 
